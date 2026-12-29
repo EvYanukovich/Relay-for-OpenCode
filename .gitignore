@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.cache/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+*.sqlite*
+*.db
+*.vsix
+*.zip
+build-tools/
+out/

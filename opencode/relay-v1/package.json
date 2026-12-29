@@ -1,0 +1,6 @@
+{
+  "name": "relay-opencode-v1",
+  "version": "1.16.0",
+  "main": "./relay-dots.js",
+  "type": "module"
+}
